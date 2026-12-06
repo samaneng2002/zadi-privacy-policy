@@ -11,7 +11,7 @@ nav{margin:8px 0 20px}</style>
 </head>
 <body>
 <h1>KineoFit: privacy policy, data deletion and terms</h1>
-<p><i>KineoFit: Gym &amp; Home Workouts, by Vitora Labs · Google Play and Huawei AppGallery · Last updated: November 19, 2026</i></p>
+<p><i>KineoFit: Gym &amp; Home Workouts, by Vitora Labs · Google Play, Huawei AppGallery and App Store · Last updated: December 6, 2026</i></p>
 <nav><a href="#privacy">Privacy policy</a> · <a href="#ios">iPhone version</a> · <a href="#delete">Delete your data</a> ·
 <a href="#terms">Terms of use</a> · <a href="#support">Support</a> · <a href="#ar">العربية</a></nav>
 <section id="privacy"><h2>Privacy policy</h2>
@@ -57,22 +57,30 @@ this model.</p>
 <p>The free version shows ads from Google AdMob with Google's User Messaging Platform (consent) in the Google Play version, or Huawei Petal Ads with Huawei's consent tools in the AppGallery version. The ad provider may collect the advertising ID (the Google Advertising ID, or Huawei's OAID),
 approximate location derived from your IP address, device information and ad interactions to show, measure and protect
 ads. Personalised ads are shown only if you agree in the consent screen; you can change your choice in Settings.
-KineoFit never passes your health, nutrition or body data to an ad provider. Buying KineoFit Pro removes all ads.</p>
+KineoFit never passes your health, nutrition or body data to an ad provider. A Remove ads subscription removes all ads.</p>
 <p>More information: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from partner apps</a> · <a href="https://adssettings.google.com">Ad settings</a> · <a href="https://consumer.huawei.com/en/privacy/privacy-policy/">Huawei Consumer Privacy Statement</a> · <a href="https://privacy.aspiegel.com/petalads/">Petal Ads Privacy Statement</a>. You can reset your advertising identifier or limit ad personalisation in
 Android Settings &gt; Google &gt; Ads (delete or reset the advertising ID) on Google Play phones, or Settings &gt; Privacy &gt; Ads and privacy (reset the OAID or turn off personalised ads) on Huawei phones.</p>
 <h3>7. Purchases</h3>
 <p>Subscriptions and purchases are handled by Google Play Billing or Huawei In-App Purchases (IAP). KineoFit receives only the
-purchase confirmation needed to unlock Pro; your payment details stay with the store.</p>
+purchase confirmation needed to turn off ads; your payment details stay with the store.</p>
 <h3>8. Other network use</h3>
 <p>When you scan a barcode that is not in the built-in food list, the app asks Open Food
 Facts (openfoodfacts.org) for that product, sending only the barcode number. Android's own backup may include KineoFit's
 small settings file (not your training, nutrition, body data or photos) if backup is on for your phone. On Google Play devices the app also stores the start date of the 14-day AI trial in Google Block Store, so reinstalling the app does not restart the trial. Only that date is stored there.
 If you turn on heat warnings, the app asks Open-Meteo (open-meteo.com) for today's weather at the city you picked,
 sending only that city's coordinates.</p>
+<p><b>Maps (Android).</b> While Settings &gt; Privacy &gt; "Show map behind routes" is on, the map behind your runs comes
+from OpenFreeMap (openfreemap.org, free, no account): your phone asks it for the map of the area shown, as any app that
+shows a map does. Your route, saved routes and run history are not sent. With the switch off, no map is loaded.</p>
+<p><b>Invite a friend (Android).</b> If you share or enter an invite code, the app stores that code, a scrambled check
+value and the random ID of this install in Google Firebase (Cloud Firestore), so both of you receive your ad-free days.
+No name, contact, email or other personal data is sent.</p>
 <p><b>Usage and crash reports.</b> To find bugs and see which features are used, the app sends usage events (for example
 "workout finished", screens opened, purchases made in the app) and crash details to <a href="https://firebase.google.com/support/privacy">Google Firebase Analytics and Firebase Crashlytics (Google Play) or Huawei AppGallery Connect Analytics Kit and Crash Service (AppGallery)</a>,
 tied to a random ID for this install. These reports never contain health values, measurements, photos or text you typed.
-You can turn them off at any time in Settings &gt; Your data &gt; Usage and crash reports.</p>
+You can turn them off at any time in Settings &gt; Your data &gt; Usage and crash reports. The app also reads its own
+settings (for example how often ads may appear) from Firebase Remote Config, or AppGallery Connect Remote Configuration
+on Huawei phones, using the same random ID; nothing about you is sent with it.</p>
 <h3>9. Children</h3>
 <p>KineoFit is meant for people aged 13 and over (16 where local law requires) and asks for your age
 during setup. It is not directed at children, and we do not knowingly collect data from children.</p>
@@ -143,6 +151,9 @@ otherwise Apple's speech service processes the audio under Apple's privacy polic
 recordings.</li>
 <li><b>Location</b> is used only while you record a run that you started, as described above. If you allowed only approximate
 location, iOS asks you for precise location for that run.</li>
+<li><b>Motion &amp; Fitness (air pressure)</b> is used only during a run you started, to measure how much you climb from your
+iPhone's air-pressure sensor. The readings stay on your iPhone with that run and are not uploaded. If you do not allow it,
+the climb is taken from GPS instead.</li>
 </ul>
 <h3>Ads and purchases on iPhone</h3>
 <p>The free iPhone version shows ads from Google AdMob, as described in "Advertising"
@@ -164,6 +175,11 @@ reports never use the advertising identifier.</p>
 Open Food Facts (only the barcode number is sent), and heat warnings ask Open-Meteo for the weather at the city you picked
 (only that city's coordinates are sent). Reminders and other notifications are created on your iPhone; no notification
 server is used.</p>
+<p><b>Maps.</b> On iPhone, the map behind your runs comes from Apple Maps. While Settings &gt; Privacy &gt; "Show map behind
+routes" is on (it is on unless you turn it off), your iPhone asks Apple for the map of the area shown, as any app that shows
+a map does, under Apple's privacy policy. Your route itself, your saved routes and your run history are not sent. With the
+switch off, no map is loaded and routes are drawn on a plain background. Route files you import or export (GPX, TCX) go
+only where you choose to open or share them.</p>
 <h3>Deleting your data on iPhone</h3>
 <p>Settings &gt; Your data &gt; Delete my data &gt; <b>Erase all my data</b> deletes
 everything KineoFit saved on your iPhone (training, meals, body data, photos, settings, widget data, scheduled reminders and
@@ -260,7 +276,7 @@ your name, Subscriptions. Cancel at least 24 hours before the period ends to avo
 </section>
 <section class="ar" id="ar" lang="ar">
 <h1>KineoFit: سياسة الخصوصية وحذف البيانات وشروط الاستخدام</h1>
-<p><i>كينيو فيت: تمارين جيم وبيت من Vitora Labs · Google Play وHuawei AppGallery · آخر تحديث: 19 نوفمبر 2026</i></p>
+<p><i>كينيو فيت: تمارين جيم وبيت من Vitora Labs · Google Play وHuawei AppGallery وApp Store · آخر تحديث: 6 ديسمبر 2026</i></p>
 <nav><a href="#ar-privacy">سياسة الخصوصية</a> · <a href="#ar-ios">نسخة iPhone</a> · <a href="#ar-delete">حذف بياناتك</a> ·
 <a href="#ar-terms">شروط الاستخدام</a> · <a href="#ar-support">الدعم</a></nav>
 <section id="ar-privacy"><h2>سياسة الخصوصية</h2>
@@ -301,20 +317,28 @@ Health Connect (مثل التمارين والمسافة ونبض القلب و�
 <p>تعرض النسخة المجانية إعلانات من Google AdMob مع منصة رسائل المستخدم من Google (الموافقة) في نسخة Google Play، أو إعلانات Petal من Huawei مع أدوات الموافقة من Huawei في نسخة AppGallery. قد يجمع مزوّد الإعلانات معرّف الإعلانات (معرّف إعلانات Google أو OAID من Huawei)
 والموقع التقريبي المستنتج من عنوان IP ومعلومات الجهاز وتفاعلاتك مع الإعلانات لعرض الإعلانات وقياسها وحمايتها. لا تُعرض
 الإعلانات المخصّصة إلا إذا وافقت في شاشة الموافقة، ويمكنك تغيير اختيارك من الإعدادات. لا يمرّر KineoFit أبدًا بياناتك
-الصحية أو الغذائية أو قياسات جسمك إلى مزوّد الإعلانات. شراء KineoFit Pro يزيل جميع الإعلانات.</p>
+الصحية أو الغذائية أو قياسات جسمك إلى مزوّد الإعلانات. اشتراك «إزالة الإعلانات» يزيل جميع الإعلانات.</p>
 <p>لمزيد من المعلومات: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from partner apps</a> · <a href="https://adssettings.google.com">Ad settings</a> · <a href="https://consumer.huawei.com/en/privacy/privacy-policy/">Huawei Consumer Privacy Statement</a> · <a href="https://privacy.aspiegel.com/petalads/">Petal Ads Privacy Statement</a>. يمكنك إعادة تعيين معرّف الإعلانات أو الحدّ من تخصيص الإعلانات من إعدادات Android ← Google ← الإعلانات (حذف معرّف الإعلانات أو إعادة تعيينه) في هواتف Google Play، أو الإعدادات ← الخصوصية ← الإعلانات والخصوصية (إعادة تعيين OAID أو إيقاف الإعلانات المخصّصة) في هواتف Huawei.</p>
 <h3>7. المشتريات</h3>
 <p>تتم الاشتراكات والمشتريات عبر الفوترة في Google Play أو المشتريات داخل التطبيق من Huawei ‏(IAP). لا يتلقى KineoFit إلا تأكيد الشراء اللازم
-لتفعيل Pro؛ وتبقى بيانات الدفع لدى المتجر.</p>
+لإيقاف الإعلانات؛ وتبقى بيانات الدفع لدى المتجر.</p>
 <h3>8. استخدامات أخرى للشبكة</h3>
 <p>عند مسح باركود غير موجود في قائمة الأطعمة المدمجة، يسأل التطبيق Open Food Facts
 ‏(openfoodfacts.org) عن المنتج، مرسلًا رقم الباركود فقط. قد يتضمن النسخ الاحتياطي في Android ملف الإعدادات الصغير الخاص
 بـ KineoFit (وليس بيانات تمرينك أو تغذيتك أو جسمك أو صورك) إذا كان النسخ الاحتياطي مفعّلًا في هاتفك. على أجهزة Google Play يحفظ التطبيق أيضًا تاريخ بدء التجربة المجانية للذكاء الاصطناعي (14 يومًا) في خدمة Block Store من Google، حتى لا تبدأ التجربة من جديد عند إعادة التثبيت. لا يُحفظ هناك سوى هذا التاريخ. وإذا فعّلت تنبيهات الحر، يطلب التطبيق من Open-Meteo
 ‏(open-meteo.com) طقس اليوم في المدينة التي اخترتها، مرسلًا إحداثيات تلك المدينة فقط.</p>
+<p><b>الخرائط (Android).</b> ما دام خيار الإعدادات ← الخصوصية ← "إظهار الخريطة خلف المسارات" مفعّلًا، تأتي الخريطة خلف جرياتك
+من OpenFreeMap ‏(openfreemap.org، مجانية وبلا حساب): يطلب هاتفك منها خريطة المنطقة المعروضة، كما يفعل أي تطبيق يعرض
+خريطة. لا يُرسل مسارك ولا مساراتك المحفوظة ولا سجلّ جرياتك. وعند إيقاف الخيار لا تُحمَّل أي خريطة.</p>
+<p><b>دعوة صديق (Android).</b> إذا شاركت رمز دعوة أو أدخلته، يحفظ التطبيق هذا الرمز وقيمة تحقّق مشفّرة والمعرّف العشوائي
+لهذا التثبيت في Google Firebase ‏(Cloud Firestore)، ليحصل كلاكما على أيام بلا إعلانات. لا يُرسل أي اسم أو جهة اتصال أو بريد
+إلكتروني أو بيانات شخصية أخرى.</p>
 <p><b>تقارير الاستخدام والأعطال.</b> لاكتشاف الأخطاء ومعرفة الميزات المستخدمة، يرسل التطبيق أحداث الاستخدام (مثل "انتهى
 التمرين" والشاشات المفتوحة والمشتريات داخل التطبيق) وتفاصيل الأعطال إلى <a href="https://firebase.google.com/support/privacy">Google Firebase Analytics وFirebase Crashlytics (Google Play) أو خدمتي Analytics Kit وCrash من Huawei AppGallery Connect ‏(AppGallery)</a>،
 مرتبطة بمعرّف عشوائي لهذا التثبيت. لا تتضمن هذه التقارير أبدًا قيمًا صحية أو قياسات أو صورًا أو نصوصًا كتبتها. يمكنك
-إيقافها في أي وقت من الإعدادات ← بياناتك ← تقارير الاستخدام والأعطال.</p>
+إيقافها في أي وقت من الإعدادات ← بياناتك ← تقارير الاستخدام والأعطال. ويقرأ التطبيق أيضًا إعداداته الخاصة (مثل عدد مرات
+ظهور الإعلانات) من Firebase Remote Config، أو من خدمة Remote Configuration في AppGallery Connect على هواتف Huawei،
+بالمعرّف العشوائي نفسه؛ ولا يُرسل معها أي شيء عنك.</p>
 <h3>9. الأطفال</h3>
 <p>KineoFit مخصّص لمن بلغوا 13 عامًا فأكثر (16 حيث يشترط القانون المحلي ذلك) ويسأل عن عمرك عند الإعداد.
 التطبيق غير موجّه للأطفال، ولا نجمع عن قصد بيانات من الأطفال.</p>
@@ -380,6 +404,8 @@ iCloud وعلى الكمبيوتر، ويمكنك حذفه من تبويب «ص�
 الكلام من Apple كلامك إلى نص على جهاز iPhone عندما يدعم جهازك لغتك محليًا؛ وإلا فتعالج خدمة الكلام من Apple الصوت وفق
 سياسة خصوصية Apple. لا يحتفظ KineoFit بالتسجيلات.</li>
 <li><b>الموقع</b> يُستخدم فقط أثناء تسجيل جري بدأته أنت، كما هو موضّح أعلاه. وإذا سمحت بالموقع التقريبي فقط، يطلب منك iOS الموقع الدقيق لذلك الجري.</li>
+<li><b>الحركة واللياقة (ضغط الهواء)</b> تُستخدم فقط أثناء جري بدأته أنت، لقياس مقدار صعودك من مستشعر ضغط الهواء في جهاز
+iPhone. تبقى القراءات على جهازك مع ذلك الجري ولا تُرفع. وإن لم تسمح بذلك، يُحسب الصعود من GPS بدلًا منه.</li>
 </ul>
 <h3>الإعلانات والمشتريات على iPhone</h3>
 <p>تعرض نسخة iPhone المجانية إعلانات من Google AdMob، كما هو موضّح في قسم
@@ -398,6 +424,10 @@ iCloud وعلى الكمبيوتر، ويمكنك حذفه من تبويب «ص�
 <p>كما في نسختي Android، يُبحث عن الباركود غير الموجود في قائمة الأطعمة المدمجة في Open Food
 Facts (يُرسل رقم الباركود فقط)، وتطلب تنبيهات الحر من Open-Meteo طقس المدينة التي اخترتها (تُرسل إحداثيات تلك المدينة فقط).
 تُنشأ التذكيرات والإشعارات الأخرى على جهاز iPhone، ولا يُستخدم أي خادم للإشعارات.</p>
+<p><b>الخرائط.</b> في جهاز iPhone تأتي الخريطة خلف جرياتك من خرائط Apple. وما دام خيار الإعدادات ← الخصوصية ← «إظهار الخريطة خلف
+المسارات» مفعّلًا (وهو مفعّل ما لم توقفه)، يطلب جهازك من Apple خريطة المنطقة المعروضة، كما يفعل أي تطبيق يعرض خريطة، وفق سياسة
+خصوصية Apple. ولا يُرسل مسارك نفسه ولا مساراتك المحفوظة ولا سجل جرياتك. وعند إيقاف الخيار لا تُحمَّل أي خريطة، وتُرسم المسارات
+على خلفية سادة. أما ملفات المسارات التي تستوردها أو تصدّرها (GPX وTCX) فتذهب فقط إلى حيث تختار فتحها أو مشاركتها.</p>
 <h3>حذف بياناتك على iPhone</h3>
 <p>الإعدادات ← بياناتك ← حذف بياناتي ← <b>امسح كل بياناتي</b> يحذف كل ما حفظه KineoFit على
 جهاز iPhone (التدريب والوجبات وبيانات الجسم والصور والإعدادات وبيانات الأدوات والتذكيرات المجدولة وأنشطة شاشة القفل) ثم يغلق
