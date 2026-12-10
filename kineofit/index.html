@@ -77,8 +77,11 @@ purchase confirmation needed to unlock Pro; your payment details stay with the s
 <p>When you scan a barcode that is not in the built-in food list, the app asks Open Food
 Facts (openfoodfacts.org) for that product, sending only the barcode number. Android's own backup may include KineoFit's
 small settings file (not your training, nutrition, body data or photos) if backup is on for your phone. On Google Play devices the app also stores the start date of the 14-day AI trial in Google Block Store, so reinstalling the app does not restart the trial. Only that date is stored there.
-If you turn on heat warnings, the app asks Open-Meteo (open-meteo.com) for today's weather at the city you picked,
-sending only that city's coordinates.</p>
+If you turn on heat warnings, the app asks MET Norway (the Norwegian Meteorological Institute, api.met.no) for the
+weather forecast at the city you picked, sending only that city's coordinates, rounded to about 1 km, and an app
+identifier (the name KineoFit and our support email; nothing about you). Like any server, MET Norway also sees your IP
+address. The forecast is kept on your phone and asked for again at most once every 3 hours, and only while heat
+warnings are on.</p>
 <p><b>Maps.</b> On Android, the map behind a finished run (on its summary and in your past runs) comes from OpenFreeMap
 (openfreemap.org) and is drawn with the MapLibre map library. While Settings &gt; Privacy &gt; "Show map behind routes" is
 on (it is on unless you turn it off), your phone asks OpenFreeMap for the map tiles of the area shown, so OpenFreeMap
@@ -97,7 +100,12 @@ them from the server (if you are offline, as soon as you are back online), and S
 <p><b>Usage and crash reports.</b> To find bugs and see which features are used, the app sends usage events (for example
 "workout finished", screens opened, purchases made in the app) and crash details to <a href="https://firebase.google.com/support/privacy">Google Firebase Analytics and Firebase Crashlytics (Google Play) or Huawei AppGallery Connect Analytics Kit and Crash Service (AppGallery)</a>,
 tied to a random ID for this install. These reports never contain health values, measurements, photos or text you typed.
-You can turn them off at any time in Settings &gt; Your data &gt; Usage and crash reports.</p>
+They are not used for advertising. Crash reports and usage statistics have their own switches in Settings &gt; Your data:
+"Share anonymous reports" (crash reports; turning it off stops all reports) and "Include usage statistics". Both are on
+when you install the app, except where the law asks for your consent first: in the European Economic Area both stay off
+until you turn them on, and in the United Kingdom and Switzerland usage statistics stay off until you turn them on. The
+app decides this from the country your phone reports (SIM, mobile network or region setting). You can turn either
+switch on or off at any time.</p>
 <h3>9. Children</h3>
 <p>KineoFit is meant for people aged 13 and over (16 where local law requires) and asks for your age
 during setup. It is not directed at children, and we do not knowingly collect data from children.</p>
@@ -198,8 +206,9 @@ values, measurements, photos or text you typed; you can turn them off at any tim
 reports never use the advertising identifier.</p>
 <h3>Other network use</h3>
 <p>As in the Android versions, a barcode that is not in the built-in food list is looked up at
-Open Food Facts (only the barcode number is sent), and heat warnings ask Open-Meteo for the weather at the city you picked
-(only that city's coordinates are sent). Reminders and other notifications are created on your iPhone; no notification
+Open Food Facts (only the barcode number is sent), and heat warnings ask MET Norway (api.met.no) for the forecast at the city you picked
+(only that city's coordinates, rounded to about 1 km, and an app identifier with our support email are sent; at most once
+every 3 hours). Reminders and other notifications are created on your iPhone; no notification
 server is used. Invite a friend works as described above, with the same records in Google Firebase and the same ways to
 delete them; on iPhone the request carries no App Check token, and the invite link opens KineoFit's App Store page (the
 App Store passes nothing on to the new install, so your friend types the code from your message).</p>
@@ -366,8 +375,10 @@ Health Connect (مثل التمارين والمسافة ونبض القلب و�
 <h3>8. استخدامات أخرى للشبكة</h3>
 <p>عند مسح باركود غير موجود في قائمة الأطعمة المدمجة، يسأل التطبيق Open Food Facts
 ‏(openfoodfacts.org) عن المنتج، مرسلًا رقم الباركود فقط. قد يتضمن النسخ الاحتياطي في Android ملف الإعدادات الصغير الخاص
-بـ KineoFit (وليس بيانات تمرينك أو تغذيتك أو جسمك أو صورك) إذا كان النسخ الاحتياطي مفعّلًا في هاتفك. على أجهزة Google Play يحفظ التطبيق أيضًا تاريخ بدء التجربة المجانية للذكاء الاصطناعي (14 يومًا) في خدمة Block Store من Google، حتى لا تبدأ التجربة من جديد عند إعادة التثبيت. لا يُحفظ هناك سوى هذا التاريخ. وإذا فعّلت تنبيهات الحر، يطلب التطبيق من Open-Meteo
-‏(open-meteo.com) طقس اليوم في المدينة التي اخترتها، مرسلًا إحداثيات تلك المدينة فقط.</p>
+بـ KineoFit (وليس بيانات تمرينك أو تغذيتك أو جسمك أو صورك) إذا كان النسخ الاحتياطي مفعّلًا في هاتفك. على أجهزة Google Play يحفظ التطبيق أيضًا تاريخ بدء التجربة المجانية للذكاء الاصطناعي (14 يومًا) في خدمة Block Store من Google، حتى لا تبدأ التجربة من جديد عند إعادة التثبيت. لا يُحفظ هناك سوى هذا التاريخ. وإذا فعّلت تنبيهات الحر، يطلب التطبيق من MET Norway
+‏(معهد الأرصاد الجوية النرويجي، api.met.no) توقعات الطقس في المدينة التي اخترتها، مرسلًا إحداثيات تلك المدينة فقط مقرّبة إلى
+نحو كيلومتر، ومعرّفًا للتطبيق (اسم KineoFit وبريد الدعم لدينا، ولا شيء عنك). وكأي خادم، يرى MET Norway عنوان IP الخاص بك.
+وتُحفظ التوقعات على هاتفك ولا تُطلب من جديد أكثر من مرة كل 3 ساعات، وما دامت تنبيهات الحر مفعّلة فقط.</p>
 <p><b>الخرائط.</b> في Android تأتي الخريطة خلف الجري المنتهي (في ملخصه وفي جرياتك السابقة) من OpenFreeMap
 ‏(openfreemap.org)، وتُرسم بمكتبة الخرائط MapLibre. وما دام خيار الإعدادات ← الخصوصية ← «إظهار الخريطة خلف المسارات»
 مفعّلًا (وهو مفعّل ما لم توقفه)، يطلب هاتفك من OpenFreeMap أجزاء خريطة المنطقة المعروضة، فيعرف OpenFreeMap أي منطقة تظهر على
@@ -383,8 +394,12 @@ Firebase App Check عبر Google Play Integrity، يثبت أنه صادر من 
 أولًا ما دمت متصلًا بالإنترنت. ولا يستطيع حذفها إلا التطبيق الذي يحمل المفتاح العشوائي.</p>
 <p><b>تقارير الاستخدام والأعطال.</b> لاكتشاف الأخطاء ومعرفة الميزات المستخدمة، يرسل التطبيق أحداث الاستخدام (مثل "انتهى
 التمرين" والشاشات المفتوحة والمشتريات داخل التطبيق) وتفاصيل الأعطال إلى <a href="https://firebase.google.com/support/privacy">Google Firebase Analytics وFirebase Crashlytics (Google Play) أو خدمتي Analytics Kit وCrash من Huawei AppGallery Connect ‏(AppGallery)</a>،
-مرتبطة بمعرّف عشوائي لهذا التثبيت. لا تتضمن هذه التقارير أبدًا قيمًا صحية أو قياسات أو صورًا أو نصوصًا كتبتها. يمكنك
-إيقافها في أي وقت من الإعدادات ← بياناتك ← تقارير الاستخدام والأعطال.</p>
+مرتبطة بمعرّف عشوائي لهذا التثبيت. لا تتضمن هذه التقارير أبدًا قيمًا صحية أو قياسات أو صورًا أو نصوصًا كتبتها، ولا تُستخدم
+للإعلانات. لتقارير الأعطال وإحصاءات الاستخدام مفتاحان في الإعدادات ← بياناتك: "مشاركة التقارير دون هوية" (تقارير الأعطال،
+وإيقافه يوقف كل التقارير) و"تضمين إحصاءات الاستخدام". كلاهما يعمل عند تثبيت التطبيق، إلا حيث يطلب القانون موافقتك أولًا: في
+المنطقة الاقتصادية الأوروبية يبقى الاثنان متوقفين حتى تشغلهما، وفي المملكة المتحدة وسويسرا تبقى إحصاءات الاستخدام متوقفة حتى
+تشغلها. يحدد التطبيق ذلك من البلد الذي يذكره هاتفك (شريحة الاتصال أو شبكة الجوال أو إعداد المنطقة). يمكنك تشغيل أي من
+المفتاحين أو إيقافه في أي وقت.</p>
 <h3>9. الأطفال</h3>
 <p>KineoFit مخصّص لمن بلغوا 13 عامًا فأكثر (16 حيث يشترط القانون المحلي ذلك) ويسأل عن عمرك عند الإعداد.
 التطبيق غير موجّه للأطفال، ولا نجمع عن قصد بيانات من الأطفال.</p>
@@ -476,7 +491,8 @@ iPhone. تبقى القراءات على جهازك مع ذلك الجري ول�
 نصوصًا كتبتها؛ ويمكنك إيقافها في أي وقت من الإعدادات ← بياناتك. ولا تستخدم هذه التقارير معرّف الإعلانات أبدًا.</p>
 <h3>استخدامات أخرى للشبكة</h3>
 <p>كما في نسختي Android، يُبحث عن الباركود غير الموجود في قائمة الأطعمة المدمجة في Open Food
-Facts (يُرسل رقم الباركود فقط)، وتطلب تنبيهات الحر من Open-Meteo طقس المدينة التي اخترتها (تُرسل إحداثيات تلك المدينة فقط).
+Facts (يُرسل رقم الباركود فقط)، وتطلب تنبيهات الحر من MET Norway ‏(api.met.no) توقعات الطقس في المدينة التي اخترتها (تُرسل إحداثيات تلك المدينة فقط مقرّبة إلى نحو
+كيلومتر، ومعرّف للتطبيق مع بريد الدعم لدينا؛ مرة كل 3 ساعات على الأكثر).
 تُنشأ التذكيرات والإشعارات الأخرى على جهاز iPhone، ولا يُستخدم أي خادم للإشعارات. وتعمل دعوة صديق كما هو موضّح أعلاه، بالسجلات نفسها في Google Firebase وبطرق الحذف نفسها؛
 غير أن الطلب على iPhone لا يحمل رمز App Check، ورابط الدعوة يفتح صفحة KineoFit في App Store (لا ينقل App Store شيئًا إلى
 التثبيت الجديد، فيكتب صديقك الرمز من رسالتك).</p>
