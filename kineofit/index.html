@@ -11,7 +11,7 @@ nav{margin:8px 0 20px}</style>
 </head>
 <body>
 <h1>KineoFit: privacy policy, data deletion and terms</h1>
-<p><i>KineoFit: Gym &amp; Home Workouts, by Vitora Labs · Google Play, Huawei AppGallery and App Store · Last updated: December 7, 2026</i></p>
+<p><i>KineoFit: AI Workout &amp; Diet, by Vitora Labs · Google Play, Huawei AppGallery and App Store · Last updated: December 16, 2026</i></p>
 <nav><a href="#privacy">Privacy policy</a> · <a href="#ios">iPhone version</a> · <a href="#delete">Delete your data</a> ·
 <a href="#terms">Terms of use</a> · <a href="#support">Support</a> · <a href="#ar">العربية</a></nav>
 <section id="privacy"><h2>Privacy policy</h2>
@@ -21,10 +21,11 @@ information the Google Play and Huawei AppGallery versions of KineoFit handle, w
 accounts and no KineoFit servers: almost everything you enter stays on your phone.</p>
 <h3>2. Information that stays on your device</h3>
 <p>Your workouts, training plan, sets and weights, runs and routes,
-readiness check-ins, food and water logs, body measurements, body-composition scans, progress photos, voice notes,
+readiness check-ins (including the optional soreness answer on days your watch sets your readiness), food and water logs, body measurements, body-composition scans, progress photos, voice notes,
 coach conversations and settings are stored only in the app's private storage on your phone. We do not receive
 them. Progress photos are never included in cloud backups. You can export your data to a file (JSON / CSV) and
-import it again from Settings &gt; Your data; the file goes only where you choose to save or share it.</p>
+import it again from Settings &gt; Your data; the file goes only where you choose to save or share it. A summary card
+you share goes only to the app you pick.</p>
 <p><b>Run safety contact.</b> If you turn on the safety check for runs, you can choose one contact with your phone's
 contact picker; KineoFit gets only that person's name and number, not access to your other contacts. The contact is kept
 only on your phone: it is never included in Android's backup or in your data export, and "Erase everything on this
@@ -46,6 +47,9 @@ otherwise your phone's speech recognition service (for example Google's) may pro
 Recordings are not stored by KineoFit.</li>
 <li><b>Location</b> (precise) is used only while you record a run that you started, to draw the route and measure distance.
 The route is stored on your phone only. Location is never used for ads by KineoFit.</li>
+<li><b>Motion and air-pressure sensors</b> are read only during a run you started: steps for your cadence and for distance
+on a treadmill or where GPS drops out, and air pressure (on phones that have the sensor) to measure how much you climb. The readings stay on
+your phone with that run.</li>
 </ul>
 <h3>4. Health data (Health Connect)</h3>
 <p>If you allow it, KineoFit reads activity and health data from
@@ -82,13 +86,17 @@ weather forecast at the city you picked, sending only that city's coordinates, r
 identifier (the name KineoFit and our support email; nothing about you). Like any server, MET Norway also sees your IP
 address. The forecast is kept on your phone and asked for again at most once every 3 hours, and only while heat
 warnings are on.</p>
-<p><b>Maps.</b> On Android, the map behind a finished run (on its summary and in your past runs) comes from OpenFreeMap
-(openfreemap.org) and is drawn with the MapLibre map library. While Settings &gt; Privacy &gt; "Show map behind routes" is
-on (it is on unless you turn it off), your phone asks OpenFreeMap for the map tiles of the area shown, so OpenFreeMap
-learns which map area is on screen (roughly where you ran) and, like any server, your IP address. Your route itself, its
+<p><b>Maps.</b> On Android, the maps of your runs (on the running screen, on a run's summary, in your past runs and
+saved routes) come from OpenFreeMap (openfreemap.org) and are drawn with the MapLibre map library. While Settings &gt;
+Privacy &gt; "Show map behind routes" is on (it is on unless you turn it off), your phone asks OpenFreeMap for the map
+images of the area shown, so OpenFreeMap learns which map area is on screen (during a run, roughly where you are) and,
+like any server, your IP address. The requests name the app and its version, nothing about you. Your route itself, its
 times and heart rate, your saved routes and your run history are not sent: the route is drawn over the map on your
-phone. With the switch off, no map is loaded and routes are drawn on a plain background. Map: OpenFreeMap &copy;
-OpenMapTiles, data &copy; OpenStreetMap contributors.</p>
+phone. With the switch off, no map is loaded anywhere and routes are drawn on a plain background; "Map during the run"
+also turns off just the map on the running screen. Map images already shown are kept on your phone (up to 50 MB) so
+routes draw again without a connection. "Save for offline" on a saved route downloads, when you tap it, the map of that
+route's area from OpenFreeMap; it is kept on your phone, inside the same 50 MB. "Clear saved maps" in My routes deletes
+them all. Map: OpenFreeMap &copy; OpenMapTiles, data &copy; OpenStreetMap contributors.</p>
 <p><b>Invite a friend.</b> When this feature is switched on in the app, invite codes are checked in Google Firebase
 (Cloud Firestore). It stores only the random invite code, a random install number made by the app, a one-way hash of a
 random key that proves the code is yours, and the time; no name, contact, device ID or health data. On Google Play phones
@@ -97,10 +105,13 @@ code that comes with the store link is read on your phone, and the invite messag
 it. You can delete these records yourself in the app: "Delete my invite data" on the Invite a friend screen deletes
 them from the server (if you are offline, as soon as you are back online), and Settings &gt; Delete my data &gt;
 "Erase all my data" deletes them first while you are online. Only the app that holds the random key can delete them.</p>
-<p><b>Usage and crash reports.</b> To find bugs and see which features are used, the app sends usage events (for example
-"workout finished", screens opened, purchases made in the app) and crash details to <a href="https://firebase.google.com/support/privacy">Google Firebase Analytics and Firebase Crashlytics (Google Play) or Huawei AppGallery Connect Analytics Kit and Crash Service (AppGallery)</a>,
-tied to a random ID for this install. These reports never contain health values, measurements, photos or text you typed.
-They are not used for advertising. Crash reports and usage statistics have their own switches in Settings &gt; Your data:
+<p><b>Usage and crash reports.</b> To find bugs and see which features are used, the app sends usage events and crash
+details to <a href="https://firebase.google.com/support/privacy">Google Firebase Analytics and Firebase Crashlytics (Google Play) or Huawei AppGallery Connect Analytics Kit and Crash Service (AppGallery)</a>, tied to a random ID for this install. They say which
+screens and features are used, for example that a workout was finished, a meal plan was made or a Remove ads purchase was
+completed, which setup step was reached, and yes/no answers such as whether a run was saved or notifications were
+allowed. With them go only the app's language and whether a heart-rate sensor or watch is paired in KineoFit. They never
+contain health, fitness, food or location data, measurements, photos or text you typed. They are not used for
+advertising. Crash reports and usage statistics have their own switches in Settings &gt; Your data:
 "Share anonymous reports" (crash reports; turning it off stops all reports) and "Include usage statistics". Both are on
 when you install the app, except where the law asks for your consent first: in the European Economic Area both stay off
 until you turn them on, and in the United Kingdom and Switzerland usage statistics stay off until you turn them on. The
@@ -176,9 +187,10 @@ otherwise Apple's speech service processes the audio under Apple's privacy polic
 recordings.</li>
 <li><b>Location</b> is used only while you record a run that you started, as described above. If you allowed only approximate
 location, iOS asks you for precise location for that run.</li>
-<li><b>Motion &amp; Fitness (air pressure)</b> is used only during a run you started, to measure how much you climb from your
-iPhone's air-pressure sensor. The readings stay on your iPhone with that run and are not uploaded. If you do not allow it,
-the climb is taken from GPS instead.</li>
+<li><b>Motion &amp; Fitness</b> is used only during a run you started: your iPhone's air-pressure sensor to measure how
+much you climb, and its step counter for your cadence and for distance on a treadmill or where GPS drops out. The
+readings stay on your iPhone with that run and are not uploaded. If you do not allow it, the climb is taken from GPS
+and steps are not counted.</li>
 </ul>
 <h3>Run safety contact on iPhone</h3>
 <p>The safety check for runs works as described above, with these differences. The
@@ -215,7 +227,8 @@ App Store passes nothing on to the new install, so your friend types the code fr
 <p><b>Maps.</b> On iPhone, the map behind your runs comes from Apple Maps. While Settings &gt; Privacy &gt; "Show map behind
 routes" is on (it is on unless you turn it off), your iPhone asks Apple for the map of the area shown, as any app that shows
 a map does, under Apple's privacy policy. Your route itself, your saved routes and your run history are not sent. With the
-switch off, no map is loaded and routes are drawn on a plain background. Route files you import or export (GPX, TCX) go
+switch off, no map is loaded and routes are drawn on a plain background; "Map during the run" also turns off just the map on
+the running screen. Apple Maps keeps its own map cache, so there is no "Save for offline" on iPhone. Route files you import or export (GPX, TCX) go
 only where you choose to open or share them.</p>
 <h3>Deleting your data on iPhone</h3>
 <p>Settings &gt; Your data &gt; Delete my data &gt; <b>Erase all my data</b> deletes
@@ -317,25 +330,26 @@ your name, Subscriptions. Cancel at least 24 hours before the period ends to avo
 <a href="#delete">Delete your data</a>.</p>
 </section>
 <section class="ar" id="ar" lang="ar">
-<h1>KineoFit: سياسة الخصوصية وحذف البيانات وشروط الاستخدام</h1>
-<p><i>كينيو فيت: تمارين جيم وبيت من Vitora Labs · Google Play وHuawei AppGallery وApp Store · آخر تحديث: 7 ديسمبر 2026</i></p>
+<h1>كينيو فيت: سياسة الخصوصية وحذف البيانات وشروط الاستخدام</h1>
+<p><i>كينيو فيت: مدرب تمارين وتغذية من Vitora Labs · Google Play وHuawei AppGallery وApp Store · آخر تحديث: 16 ديسمبر 2026</i></p>
 <nav><a href="#ar-privacy">سياسة الخصوصية</a> · <a href="#ar-ios">نسخة iPhone</a> · <a href="#ar-delete">حذف بياناتك</a> ·
 <a href="#ar-terms">شروط الاستخدام</a> · <a href="#ar-support">الدعم</a></nav>
 <section id="ar-privacy"><h2>سياسة الخصوصية</h2>
 <h3>1. من نحن</h3>
-<p>KineoFit تطبيق للتمرين والتغذية من تطوير Vitora Labs ("نحن"). توضّح هذه السياسة المعلومات التي
-تتعامل معها نسختي Google Play وHuawei AppGallery من KineoFit، وإلى أين تذهب، والخيارات المتاحة لك. لا يحتوي KineoFit على حسابات مستخدمين ولا
+<p>كينيو فيت تطبيق للتمرين والتغذية من تطوير Vitora Labs ("نحن"). توضّح هذه السياسة المعلومات التي
+تتعامل معها نسختي Google Play وHuawei AppGallery من كينيو فيت، وإلى أين تذهب، والخيارات المتاحة لك. لا يحتوي كينيو فيت على حسابات مستخدمين ولا
 على خوادم خاصة به: معظم ما تُدخله يبقى على هاتفك.</p>
 <h3>2. معلومات تبقى على جهازك</h3>
-<p>تمارينك وخطة تدريبك ومجموعاتك وأوزانك وجرياتك ومساراتها وتقييمات الجاهزية وسجلات
+<p>تمارينك وخطة تدريبك ومجموعاتك وأوزانك وجرياتك ومساراتها وتقييمات الجاهزية (ومنها إجابة الشعور بالألم الاختيارية في الأيام التي تحدد فيها ساعتك جاهزيتك) وسجلات
 الطعام والماء وقياسات الجسم وفحوصات تكوين الجسم وصور التقدم والملاحظات الصوتية ومحادثات المدرب والإعدادات تُحفظ فقط
 في التخزين الخاص بالتطبيق على هاتفك، ولا تصلنا. لا تُضمَّن صور التقدم أبدًا في النسخ الاحتياطي السحابي. يمكنك تصدير بياناتك
-إلى ملف (JSON / CSV) واستيرادها من الإعدادات ← بياناتك؛ ويذهب الملف فقط إلى حيث تختار حفظه أو مشاركته.</p>
+إلى ملف (JSON / CSV) واستيرادها من الإعدادات ← بياناتك؛ ويذهب الملف فقط إلى حيث تختار حفظه أو مشاركته. وبطاقة الملخص التي
+تشاركها تذهب فقط إلى التطبيق الذي تختاره.</p>
 <p><b>جهة اتصال السلامة في الجري.</b> إذا فعّلت فحص السلامة في الجري، يمكنك اختيار جهة اتصال واحدة من منتقي جهات الاتصال
-في هاتفك؛ ولا يحصل KineoFit إلا على اسمها ورقمها، من دون الوصول إلى بقية جهات اتصالك. تُحفظ جهة الاتصال على هاتفك فقط: لا
-تدخل أبدًا في النسخ الاحتياطي في Android ولا في ملف تصدير بياناتك، ويحذفها «مسح كل شيء على هذا الهاتف». لا يرسل KineoFit
-أي رسالة بنفسه، وليس لديه خادم لذلك. عندما تضغط لكتابة رسالة «بدأت الجري»، أو رسالة طلب المساعدة بعد التنبيه (إذا توقفت عن
-الحركة ولم يُجب أحد عن سؤال «هل أنت بخير؟»)، يُفتح تطبيق الرسائل في هاتفك والرسالة جاهزة إلى جهة الاتصال، أو تُفتح قائمة
+في هاتفك؛ ولا يحصل كينيو فيت إلا على اسمها ورقمها، من دون الوصول إلى بقية جهات اتصالك. تُحفظ جهة الاتصال على هاتفك فقط: لا
+تدخل أبدًا في النسخ الاحتياطي في Android ولا في ملف تصدير بياناتك، ويحذفها "مسح كل شيء على هذا الهاتف". لا يرسل كينيو فيت
+أي رسالة بنفسه، وليس لديه خادم لذلك. عندما تضغط لكتابة رسالة "بدأت الجري"، أو رسالة طلب المساعدة بعد التنبيه (إذا توقفت عن
+الحركة ولم يُجب أحد عن سؤال "هل أنت بخير؟")، يُفتح تطبيق الرسائل في هاتفك والرسالة جاهزة إلى جهة الاتصال، أو تُفتح قائمة
 المشاركة إذا لم تختر جهة اتصال أو اخترت تطبيقًا آخر، ثم ترسلها أنت (أو من يحمل الهاتف) من هناك. تذكر رسالة البدء موعد عودتك
 المتوقع، ورابط خريطة (openstreetmap.org) لمكان البدء مقرّبًا إلى نحو 100 متر إذا وجده هاتفك خلال ثوانٍ. وتذكر رسالة المساعدة
 منذ متى لم تتحرك، مع رابط لآخر مكان عرفه هاتفك. ولا يُظهر إشعار شاشة القفل جهة الاتصال ولا المكان أبدًا.</p>
@@ -346,14 +360,16 @@ your name, Subscriptions. Cancel at least 24 hours before the period ends to avo
 تلتقطها، في التخزين الخاص بالتطبيق.</li>
 <li><b>الميكروفون</b> يُستخدم فقط أثناء ضغطك على زر الصوت (أوامر التمرين الصوتية والتحدث إلى المدرب). يُحوَّل الكلام إلى نص
 على هاتفك عندما يدعم الهاتف التعرّف على الكلام على الجهاز أو يستطيع نموذج الذكاء الاصطناعي المُنزَّل ذلك؛ وإلا فقد تعالج خدمة
-التعرّف على الكلام في هاتفك (مثل خدمة Google) الصوت وفق سياستها. لا يحتفظ KineoFit بالتسجيلات.</li>
+التعرّف على الكلام في هاتفك (مثل خدمة Google) الصوت وفق سياستها. لا يحتفظ كينيو فيت بالتسجيلات.</li>
 <li><b>الموقع</b> (الدقيق) يُستخدم فقط أثناء تسجيل جري بدأته أنت، لرسم المسار وقياس المسافة. يُحفظ المسار على هاتفك فقط.
-ولا يستخدم KineoFit الموقع للإعلانات أبدًا.</li>
+ولا يستخدم كينيو فيت الموقع للإعلانات أبدًا.</li>
+<li><b>مستشعرا الحركة وضغط الهواء</b> يُقرآن فقط أثناء جري بدأته أنت: الخطوات لحساب إيقاع خطواتك والمسافة على جهاز المشي
+أو حين تضعف إشارة GPS، وضغط الهواء (في الهواتف التي فيها هذا المستشعر) لقياس مقدار صعودك. تبقى القراءات على هاتفك مع ذلك الجري.</li>
 </ul>
 <h3>4. البيانات الصحية (Health Connect)</h3>
-<p>إذا سمحت بذلك، يقرأ KineoFit بيانات النشاط والصحة من
+<p>إذا سمحت بذلك، يقرأ كينيو فيت بيانات النشاط والصحة من
 Health Connect (مثل التمارين والمسافة ونبض القلب وتغيّر معدل النبض ونبض الراحة والنوم والوزن ونسبة الدهون) لتكييف
-خطة تدريبك وحساب جاهزيتك اليومية وعرض تقدّمك. وإذا فعّلت كل خيار على حدة، يكتب KineoFit تمارينك وجرياتك ووزنك ونسبة الدهون
+خطة تدريبك وحساب جاهزيتك اليومية وعرض تقدّمك. وإذا فعّلت كل خيار على حدة، يكتب كينيو فيت تمارينك وجرياتك ووزنك ونسبة الدهون
 وطاقة الطعام والماء إلى Health Connect لتعرضها التطبيقات الأخرى. يمكنك تغيير هذه الأذونات في أي وقت من Health Connect.</p>
 <p>تُعالَج البيانات الصحية المقروءة من Health Connect على جهازك فقط. <b>لا</b> تُرسل إلينا ولا إلى أي طرف ثالث، و<b>لا</b>
 تُستخدم للإعلانات، و<b>لا</b> تُباع، و<b>لا</b> تُستخدم لتقييم الأهلية الائتمانية أو للإقراض. ويخضع استخدام هذه البيانات
@@ -366,25 +382,29 @@ Health Connect (مثل التمارين والمسافة ونبض القلب و�
 <h3>6. الإعلانات</h3>
 <p>تعرض النسخة المجانية إعلانات من Google AdMob مع منصة رسائل المستخدم من Google (الموافقة) في نسخة Google Play، أو إعلانات Petal من Huawei مع أدوات الموافقة من Huawei في نسخة AppGallery. قد يجمع مزوّد الإعلانات معرّف الإعلانات (معرّف إعلانات Google أو OAID من Huawei)
 والموقع التقريبي المستنتج من عنوان IP ومعلومات الجهاز وتفاعلاتك مع الإعلانات لعرض الإعلانات وقياسها وحمايتها. لا تُعرض
-الإعلانات المخصّصة إلا إذا وافقت في شاشة الموافقة، ويمكنك تغيير اختيارك من الإعدادات. لا يمرّر KineoFit أبدًا بياناتك
-الصحية أو الغذائية أو قياسات جسمك إلى مزوّد الإعلانات. شراء KineoFit Pro يزيل جميع الإعلانات.</p>
+الإعلانات المخصّصة إلا إذا وافقت في شاشة الموافقة، ويمكنك تغيير اختيارك من الإعدادات. لا يمرّر كينيو فيت أبدًا بياناتك
+الصحية أو الغذائية أو قياسات جسمك إلى مزوّد الإعلانات. شراء كينيو فيت برو يزيل جميع الإعلانات.</p>
 <p>لمزيد من المعلومات: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from partner apps</a> · <a href="https://adssettings.google.com">Ad settings</a> · <a href="https://consumer.huawei.com/en/privacy/privacy-policy/">Huawei Consumer Privacy Statement</a> · <a href="https://privacy.aspiegel.com/petalads/">Petal Ads Privacy Statement</a>. يمكنك إعادة تعيين معرّف الإعلانات أو الحدّ من تخصيص الإعلانات من إعدادات Android ← Google ← الإعلانات (حذف معرّف الإعلانات أو إعادة تعيينه) في هواتف Google Play، أو الإعدادات ← الخصوصية ← الإعلانات والخصوصية (إعادة تعيين OAID أو إيقاف الإعلانات المخصّصة) في هواتف Huawei.</p>
 <h3>7. المشتريات</h3>
-<p>تتم الاشتراكات والمشتريات عبر الفوترة في Google Play أو المشتريات داخل التطبيق من Huawei ‏(IAP). لا يتلقى KineoFit إلا تأكيد الشراء اللازم
+<p>تتم الاشتراكات والمشتريات عبر الفوترة في Google Play أو المشتريات داخل التطبيق من Huawei ‏(IAP). لا يتلقى كينيو فيت إلا تأكيد الشراء اللازم
 لتفعيل Pro؛ وتبقى بيانات الدفع لدى المتجر.</p>
 <h3>8. استخدامات أخرى للشبكة</h3>
 <p>عند مسح باركود غير موجود في قائمة الأطعمة المدمجة، يسأل التطبيق Open Food Facts
 ‏(openfoodfacts.org) عن المنتج، مرسلًا رقم الباركود فقط. قد يتضمن النسخ الاحتياطي في Android ملف الإعدادات الصغير الخاص
-بـ KineoFit (وليس بيانات تمرينك أو تغذيتك أو جسمك أو صورك) إذا كان النسخ الاحتياطي مفعّلًا في هاتفك. على أجهزة Google Play يحفظ التطبيق أيضًا تاريخ بدء التجربة المجانية للذكاء الاصطناعي (14 يومًا) في خدمة Block Store من Google، حتى لا تبدأ التجربة من جديد عند إعادة التثبيت. لا يُحفظ هناك سوى هذا التاريخ. وإذا فعّلت تنبيهات الحر، يطلب التطبيق من MET Norway
+بـ كينيو فيت (وليس بيانات تمرينك أو تغذيتك أو جسمك أو صورك) إذا كان النسخ الاحتياطي مفعّلًا في هاتفك. على أجهزة Google Play يحفظ التطبيق أيضًا تاريخ بدء التجربة المجانية للذكاء الاصطناعي (14 يومًا) في خدمة Block Store من Google، حتى لا تبدأ التجربة من جديد عند إعادة التثبيت. لا يُحفظ هناك سوى هذا التاريخ. وإذا فعّلت تنبيهات الحر، يطلب التطبيق من MET Norway
 ‏(معهد الأرصاد الجوية النرويجي، api.met.no) توقعات الطقس في المدينة التي اخترتها، مرسلًا إحداثيات تلك المدينة فقط مقرّبة إلى
-نحو كيلومتر، ومعرّفًا للتطبيق (اسم KineoFit وبريد الدعم لدينا، ولا شيء عنك). وكأي خادم، يرى MET Norway عنوان IP الخاص بك.
+نحو كيلومتر، ومعرّفًا للتطبيق (اسم كينيو فيت وبريد الدعم لدينا، ولا شيء عنك). وكأي خادم، يرى MET Norway عنوان IP الخاص بك.
 وتُحفظ التوقعات على هاتفك ولا تُطلب من جديد أكثر من مرة كل 3 ساعات، وما دامت تنبيهات الحر مفعّلة فقط.</p>
-<p><b>الخرائط.</b> في Android تأتي الخريطة خلف الجري المنتهي (في ملخصه وفي جرياتك السابقة) من OpenFreeMap
-‏(openfreemap.org)، وتُرسم بمكتبة الخرائط MapLibre. وما دام خيار الإعدادات ← الخصوصية ← «إظهار الخريطة خلف المسارات»
-مفعّلًا (وهو مفعّل ما لم توقفه)، يطلب هاتفك من OpenFreeMap أجزاء خريطة المنطقة المعروضة، فيعرف OpenFreeMap أي منطقة تظهر على
-الشاشة (أي المكان التقريبي لجريك)، وكأي خادم يرى عنوان IP الخاص بك. ولا يُرسل مسارك نفسه ولا أوقاته ولا نبض قلبك ولا مساراتك
-المحفوظة ولا سجل جرياتك: يُرسم المسار فوق الخريطة على هاتفك. وعند إيقاف الخيار لا تُحمَّل أي خريطة، وتُرسم المسارات على خلفية
-سادة. الخريطة: OpenFreeMap &copy; OpenMapTiles، البيانات &copy; مساهمو OpenStreetMap.</p>
+<p><b>الخرائط.</b> في Android تأتي خرائط جرياتك (في شاشة الجري، وفي ملخص الجري، وفي جرياتك السابقة ومساراتك المحفوظة) من
+OpenFreeMap ‏(openfreemap.org)، وتُرسم بمكتبة الخرائط MapLibre. وما دام خيار الإعدادات ← الخصوصية ← "إظهار الخريطة خلف المسارات"
+مفعّلًا (وهو مفعّل ما لم توقفه)، يطلب هاتفك من OpenFreeMap صور خريطة المنطقة المعروضة، فيعرف OpenFreeMap أي منطقة تظهر على
+الشاشة (أثناء الجري: المكان التقريبي الذي أنت فيه)، وكأي خادم يرى عنوان IP الخاص بك. وتذكر الطلبات اسم التطبيق ونسخته، ولا شيء
+عنك. ولا يُرسل مسارك نفسه ولا أوقاته ولا نبض قلبك ولا مساراتك المحفوظة ولا سجل جرياتك: يُرسم المسار فوق الخريطة على هاتفك. وعند
+إيقاف الخيار لا تُحمَّل أي خريطة في أي مكان، وتُرسم المسارات على خلفية سادة؛ ويوقف خيار "الخريطة أثناء الجري" خريطة شاشة الجري
+وحدها. وتُحفظ صور الخريطة التي ظهرت من قبل على هاتفك (حتى 50 ميغابايت) لتُرسم المسارات من جديد دون اتصال. ويُنزّل زر "حفظ
+للاستخدام دون اتصال" في المسار المحفوظ، عندما تضغطه، خريطة منطقة ذلك المسار من OpenFreeMap، وتُحفظ على هاتفك ضمن الـ50
+ميغابايت نفسها. ويحذفها كلها زر "مسح الخرائط المحفوظة" في مساراتي. الخريطة: OpenFreeMap &copy; OpenMapTiles، البيانات &copy;
+مساهمو OpenStreetMap.</p>
 <p><b>دعوة صديق.</b> عندما تكون هذه الميزة مفعّلة في التطبيق، يُتحقق من رموز الدعوة في Google Firebase ‏(Cloud Firestore)، ولا
 يحفظ إلا رمز الدعوة العشوائي، ورقم تثبيت عشوائيًا ينشئه التطبيق، وبصمة أحادية الاتجاه (hash) لمفتاح عشوائي يثبت أن الرمز لك،
 والوقت؛ ولا يحفظ اسمًا ولا جهة اتصال ولا معرّف جهاز ولا بيانات صحية. وفي هواتف Google Play يحمل الطلب أيضًا رمز تحقق من
@@ -392,16 +412,17 @@ Firebase App Check عبر Google Play Integrity، يثبت أنه صادر من 
 هاتفك، ورسالة الدعوة تذهب فقط إلى حيث تختار مشاركتها. ويمكنك حذف هذه السجلات بنفسك من التطبيق: "حذف بيانات الدعوة" في
 شاشة دعوة صديق يحذفها من الخادم (وإن لم تكن متصلًا فعند عودة الاتصال)، والإعدادات ← حذف بياناتي ← "امسح كل بياناتي" يحذفها
 أولًا ما دمت متصلًا بالإنترنت. ولا يستطيع حذفها إلا التطبيق الذي يحمل المفتاح العشوائي.</p>
-<p><b>تقارير الاستخدام والأعطال.</b> لاكتشاف الأخطاء ومعرفة الميزات المستخدمة، يرسل التطبيق أحداث الاستخدام (مثل "انتهى
-التمرين" والشاشات المفتوحة والمشتريات داخل التطبيق) وتفاصيل الأعطال إلى <a href="https://firebase.google.com/support/privacy">Google Firebase Analytics وFirebase Crashlytics (Google Play) أو خدمتي Analytics Kit وCrash من Huawei AppGallery Connect ‏(AppGallery)</a>،
-مرتبطة بمعرّف عشوائي لهذا التثبيت. لا تتضمن هذه التقارير أبدًا قيمًا صحية أو قياسات أو صورًا أو نصوصًا كتبتها، ولا تُستخدم
-للإعلانات. لتقارير الأعطال وإحصاءات الاستخدام مفتاحان في الإعدادات ← بياناتك: "مشاركة التقارير دون هوية" (تقارير الأعطال،
+<p><b>تقارير الاستخدام والأعطال.</b> لاكتشاف الأخطاء ومعرفة الميزات المستخدمة، يرسل التطبيق أحداث الاستخدام وتفاصيل الأعطال
+إلى <a href="https://firebase.google.com/support/privacy">Google Firebase Analytics وFirebase Crashlytics (Google Play) أو خدمتي Analytics Kit وCrash من Huawei AppGallery Connect ‏(AppGallery)</a>، مرتبطة بمعرّف عشوائي لهذا التثبيت. وتبيّن هذه التقارير الشاشات والميزات
+المستخدمة فقط، مثل إنهاء تمرين أو إعداد خطة وجبات أو إتمام شراء "إزالة الإعلانات"، وخطوة الإعداد التي وصلت إليها، وإجابات
+بنعم أو لا مثل حفظ الجري أو السماح بالإشعارات. ولا يُرسل معها إلا لغة التطبيق، وهل في كينيو فيت حزام نبض أو ساعة مقترنة. ولا
+تتضمن أبدًا بيانات صحية أو بيانات لياقة أو طعام أو موقع، ولا قياسات أو صورًا أو نصًا كتبته، ولا تُستخدم للإعلانات. لتقارير الأعطال وإحصاءات الاستخدام مفتاحان في الإعدادات ← بياناتك: "مشاركة التقارير دون هوية" (تقارير الأعطال،
 وإيقافه يوقف كل التقارير) و"تضمين إحصاءات الاستخدام". كلاهما يعمل عند تثبيت التطبيق، إلا حيث يطلب القانون موافقتك أولًا: في
 المنطقة الاقتصادية الأوروبية يبقى الاثنان متوقفين حتى تشغلهما، وفي المملكة المتحدة وسويسرا تبقى إحصاءات الاستخدام متوقفة حتى
 تشغلها. يحدد التطبيق ذلك من البلد الذي يذكره هاتفك (شريحة الاتصال أو شبكة الجوال أو إعداد المنطقة). يمكنك تشغيل أي من
 المفتاحين أو إيقافه في أي وقت.</p>
 <h3>9. الأطفال</h3>
-<p>KineoFit مخصّص لمن بلغوا 13 عامًا فأكثر (16 حيث يشترط القانون المحلي ذلك) ويسأل عن عمرك عند الإعداد.
+<p>كينيو فيت مخصّص لمن بلغوا 13 عامًا فأكثر (16 حيث يشترط القانون المحلي ذلك) ويسأل عن عمرك عند الإعداد.
 التطبيق غير موجّه للأطفال، ولا نجمع عن قصد بيانات من الأطفال.</p>
 <h3>10. الاحتفاظ ببياناتك أو حذفها</h3>
 <p>بما أن بياناتك على هاتفك فأنت المتحكّم بها. تتيح لك صفحة الإعدادات ← بياناتك ←
@@ -420,7 +441,7 @@ Firebase App Check عبر Google Play Integrity، يثبت أنه صادر من 
 <p>تُحفظ البيانات في التخزين الخاص بالتطبيق المحمي من Android. وتستخدم اتصالات التطبيق وخدمات الإعلانات
 والمشتريات التشفير (HTTPS/TLS). لا توجد طريقة آمنة تمامًا، لكننا نُبقي البيانات على جهازك لتقليل المخاطر.</p>
 <h3>12. تنبيه صحي</h3>
-<p>يقدّم KineoFit إرشادات عامة للياقة والتغذية. وهو ليس جهازًا طبيًا ولا يقدّم نصائح طبية. توقّف إذا
+<p>يقدّم كينيو فيت إرشادات عامة للياقة والتغذية. وهو ليس جهازًا طبيًا ولا يقدّم نصائح طبية. توقّف إذا
 شعرت بألم واستشر مختصًا صحيًا قبل إجراء تغييرات كبيرة.</p>
 <h3>13. التغييرات</h3>
 <p>قد نحدّث هذه السياسة عند تغيّر التطبيق. يوضّح التاريخ في الأعلى أحدث نسخة، وتُعرض التغييرات المهمة
@@ -430,27 +451,27 @@ Firebase App Check عبر Google Play Integrity، يثبت أنه صادر من 
 </section>
 <section id="ar-ios"><h2>نسخة iPhone ‏(App Store)</h2>
 <h3>كيف تختلف نسخة iPhone</h3>
-<p>تعمل نسخة iPhone من KineoFit مثل نسختي Android الموصوفتين أعلاه، مع الاختلافات التالية.
+<p>تعمل نسخة iPhone من كينيو فيت مثل نسختي Android الموصوفتين أعلاه، مع الاختلافات التالية.
 وحيث يختلف هذا الجزء عن الأقسام السابقة، يسري هذا الجزء على نسخة iPhone.</p>
 <h3>البيانات الصحية (صحة Apple)</h3>
-<p>إذا سمحت بذلك، يقرأ KineoFit من تطبيق صحة Apple التمارين ومسافة المشي والجري ونبض
+<p>إذا سمحت بذلك، يقرأ كينيو فيت من تطبيق صحة Apple التمارين ومسافة المشي والجري ونبض
 القلب وتغيّر معدل النبض ونبض الراحة والنوم والوزن ونسبة الدهون، لتكييف خطة تدريبك وحساب جاهزيتك اليومية وعرض تقدّمك.
-وإذا فعّلت كل خيار على حدة، يكتب KineoFit إلى صحة Apple تمارينك وجرياتك ووزنك ونسبة الدهون، وطاقة سجل طعامك وبروتينه
+وإذا فعّلت كل خيار على حدة، يكتب كينيو فيت إلى صحة Apple تمارينك وجرياتك ووزنك ونسبة الدهون، وطاقة سجل طعامك وبروتينه
 ودهونه وكربوهيدراته، والماء، لتعرضها تطبيقاتك الصحية الأخرى. يمكنك تغيير هذه الأذونات في أي وقت من تطبيق صحة أو من
 إعدادات iPhone.</p>
 <p>تُعالَج البيانات المقروءة من صحة Apple على جهاز iPhone فقط. <b>لا</b> تُرسل إلينا ولا إلى أي طرف ثالث، و<b>لا</b>
-تُستخدم للإعلانات أو التسويق، و<b>لا</b> تُباع، و<b>لا</b> يحفظها KineoFit في iCloud.</p>
+تُستخدم للإعلانات أو التسويق، و<b>لا</b> تُباع، و<b>لا</b> يحفظها كينيو فيت في iCloud.</p>
 <h3>نبض القلب من Apple Watch</h3>
-<p>إذا اخترت Apple Watch جهازًا لقياس النبض، يقرأ KineoFit النبض الذي تسجّله ساعتك في
-صحة Apple أثناء تمرين تشغّله على الساعة، ويعرضه أثناء تمرينك أو جريك في KineoFit. ويُحفظ على جهاز iPhone فقط مع تلك
-الجلسة. لا يوجد تطبيق KineoFit على الساعة. ويعمل حزام الصدر بالبلوتوث أو بث النبض من الساعة كما في نسختي Android.</p>
+<p>إذا اخترت Apple Watch جهازًا لقياس النبض، يقرأ كينيو فيت النبض الذي تسجّله ساعتك في
+صحة Apple أثناء تمرين تشغّله على الساعة، ويعرضه أثناء تمرينك أو جريك في كينيو فيت. ويُحفظ على جهاز iPhone فقط مع تلك
+الجلسة. لا يوجد تطبيق كينيو فيت على الساعة. ويعمل حزام الصدر بالبلوتوث أو بث النبض من الساعة كما في نسختي Android.</p>
 <h3>التخزين والنسخ الاحتياطي</h3>
-<p>كل ما يحفظه KineoFit (التدريب والتغذية وبيانات الجسم وصور التقدم والإعدادات) يُحفظ
+<p>كل ما يحفظه كينيو فيت (التدريب والتغذية وبيانات الجسم وصور التقدم والإعدادات) يُحفظ
 في التخزين الخاص بالتطبيق على جهاز iPhone، ويحميه نظام iOS، ويُستثنى من النسخ الاحتياطي في iCloud وعلى الكمبيوتر. ولا
 يدخل النسخة الاحتياطية لجهازك إلا اللغة التي اخترتها للتطبيق. لنقل بياناتك إلى جهاز iPhone جديد، صدّرها من الإعدادات ←
 بياناتك ثم استورد الملف في الجهاز الجديد. تعرض أدوات الشاشة الرئيسية جلسة اليوم وسلسلة أيامك من نسخة في المجلد المشترك
 الخاص بالتطبيق، وهو مستثنى من النسخ الاحتياطي أيضًا. وأثناء التمرين أو الجري تعرض شاشة القفل وDynamic Island المؤقت
-والخطوة الحالية، ويمكنك إيقاف ذلك من إعدادات iPhone ← KineoFit ← الأنشطة المباشرة.</p>
+والخطوة الحالية، ويمكنك إيقاف ذلك من إعدادات iPhone ← كينيو فيت ← الأنشطة المباشرة.</p>
 <h3>الكاميرا والميكروفون والكلام والموقع</h3>
 <ul>
 <li><b>الكاميرا</b> تُستخدم فقط عندما تشغّلها: باركود الطعام وملصقات القيم الغذائية وأوراق نتائج تكوين الجسم (تُقرأ على
@@ -458,33 +479,34 @@ Firebase App Check عبر Google Play Integrity، يثبت أنه صادر من 
 <li><b>صور الوجبات ونموذج الذكاء الاصطناعي.</b> كما في نسختي Android، تُقرأ صورة الوجبة بنموذج ذكاء اصطناعي تختار أنت تنزيله
 (Gemma من Hugging Face، نحو 2.6 غيغابايت، ويُعرض فقط على أجهزة iPhone ذات الذاكرة الكافية). لا يرسل التنزيل أي بيانات شخصية،
 وكما في أي تنزيل يرى الخادم عنوان IP الخاص بك. يُحفظ ملف النموذج في التخزين الخاص بالتطبيق ويُستثنى من النسخ الاحتياطي في
-iCloud وعلى الكمبيوتر، ويمكنك حذفه من تبويب «صورة». تُقرأ الصورة على جهاز iPhone، ولا تُرسل إلينا ولا إلى أي مزوّد ذكاء
+iCloud وعلى الكمبيوتر، ويمكنك حذفه من تبويب "صورة". تُقرأ الصورة على جهاز iPhone، ولا تُرسل إلينا ولا إلى أي مزوّد ذكاء
 اصطناعي، وتُحذف فور قراءتها. على iPhone يُستخدم هذا النموذج لصور الوجبات فقط، أما الصوت فيستخدم التعرّف على الكلام من Apple
 كما هو موضّح أدناه.</li>
 <li><b>الميكروفون والتعرّف على الكلام</b> يُستخدمان فقط أثناء استخدامك الأوامر الصوتية أو التحدث إلى المدرب. يحوّل التعرّف على
 الكلام من Apple كلامك إلى نص على جهاز iPhone عندما يدعم جهازك لغتك محليًا؛ وإلا فتعالج خدمة الكلام من Apple الصوت وفق
-سياسة خصوصية Apple. لا يحتفظ KineoFit بالتسجيلات.</li>
+سياسة خصوصية Apple. لا يحتفظ كينيو فيت بالتسجيلات.</li>
 <li><b>الموقع</b> يُستخدم فقط أثناء تسجيل جري بدأته أنت، كما هو موضّح أعلاه. وإذا سمحت بالموقع التقريبي فقط، يطلب منك iOS الموقع الدقيق لذلك الجري.</li>
-<li><b>الحركة واللياقة (ضغط الهواء)</b> تُستخدم فقط أثناء جري بدأته أنت، لقياس مقدار صعودك من مستشعر ضغط الهواء في جهاز
-iPhone. تبقى القراءات على جهازك مع ذلك الجري ولا تُرفع. وإن لم تسمح بذلك، يُحسب الصعود من GPS بدلًا منه.</li>
+<li><b>الحركة واللياقة</b> تُستخدم فقط أثناء جري بدأته أنت: مستشعر ضغط الهواء في جهاز iPhone لقياس مقدار صعودك، وعدّاد
+الخطوات لحساب إيقاع خطواتك والمسافة على جهاز المشي أو حين تضعف إشارة GPS. تبقى القراءات على جهازك مع ذلك الجري ولا تُرفع.
+وإن لم تسمح بذلك، يُحسب الصعود من GPS ولا تُعدّ الخطوات.</li>
 </ul>
 <h3>جهة اتصال السلامة على iPhone</h3>
 <p>يعمل فحص السلامة في الجري كما هو موضّح أعلاه، مع هذه الاختلافات. تُختار جهة الاتصال
-من منتقي جهات الاتصال في iPhone، فلا يحصل KineoFit على إذن الوصول إلى جهات اتصالك، بل على الرقم الذي تضغط عليه فقط. وتُحفظ
+من منتقي جهات الاتصال في iPhone، فلا يحصل كينيو فيت على إذن الوصول إلى جهات اتصالك، بل على الرقم الذي تضغط عليه فقط. وتُحفظ
 في التخزين الخاص بالتطبيق على جهاز iPhone، وتُستثنى من النسخ الاحتياطي في iCloud وعلى الكمبيوتر، ولا تدخل ملف تصدير بياناتك،
 ويحذفها خيار مسح كل بياناتي. لا يسمح iOS لأي تطبيق بإرسال رسالة نصية بنفسه: تُفتح الرسالة في تطبيق الرسائل وهي جاهزة إلى جهة
 الاتصال (أو في قائمة المشاركة إذا لم تختر جهة اتصال أو اخترت تطبيقًا آخر، أو لم يكن جهازك قادرًا على إرسال الرسائل النصية)، ثم
-تضغط أنت أو من يحمل الهاتف «إرسال». ويصل السؤال والتنبيه في إشعار حسّاس للوقت فيه زرّا «أنا بخير» و«إرسال رسالة استغاثة»؛
-ويفتح الزر الثاني KineoFit، الذي يفتح الرسالة. ولا يُظهر الإشعار جهة الاتصال ولا المكان أبدًا.</p>
+تضغط أنت أو من يحمل الهاتف "إرسال". ويصل السؤال والتنبيه في إشعار حسّاس للوقت فيه زرّا "أنا بخير" و"إرسال رسالة استغاثة"؛
+ويفتح الزر الثاني كينيو فيت، الذي يفتح الرسالة. ولا يُظهر الإشعار جهة الاتصال ولا المكان أبدًا.</p>
 <h3>الإعلانات والمشتريات على iPhone</h3>
 <p>تعرض نسخة iPhone المجانية إعلانات من Google AdMob، كما هو موضّح في قسم
 "الإعلانات" أعلاه. وحيث يفرض القانون ذلك، تسألك شاشة الموافقة من Google أولًا. ثم، فقط إذا أبقيت الإعلانات المخصّصة مفعّلة،
-يسألك جهاز iPhone هل تسمح لـ KineoFit بالتتبّع. إذا ضغطت "السماح"، يجوز لـ Google استخدام معرّف الإعلانات في جهازك لتخصيص
+يسألك جهاز iPhone هل تسمح لـ كينيو فيت بالتتبّع. إذا ضغطت "السماح"، يجوز لـ Google استخدام معرّف الإعلانات في جهازك لتخصيص
 الإعلانات؛ وإن لم تسمح، تظهر الإعلانات أيضًا لكنها غير مخصّصة ولا يُستخدم المعرّف. يمكنك تغيير ذلك في أي وقت من إعدادات iPhone
-← الخصوصية والأمن ← التتبّع، ومن إعدادات KineoFit. لا يمرّر KineoFit أبدًا بياناتك الصحية أو الغذائية أو قياسات جسمك إلى
+← الخصوصية والأمن ← التتبّع، ومن إعدادات كينيو فيت. لا يمرّر كينيو فيت أبدًا بياناتك الصحية أو الغذائية أو قياسات جسمك إلى
 مزوّد الإعلانات.</p>
 <p>تبيع Apple اشتراكات "إزالة الإعلانات" وتتولاها عبر App Store، وفق قواعد Apple في الدفع والتجديد والإلغاء والاسترداد؛ ويمكنك
-إدارتها أو إلغاؤها من إعدادات حساب Apple. لا يتلقى KineoFit إلا تأكيد أن الاشتراك فعّال، فتُزال جميع الإعلانات فورًا؛ وبعد
+إدارتها أو إلغاؤها من إعدادات حساب Apple. لا يتلقى كينيو فيت إلا تأكيد أن الاشتراك فعّال، فتُزال جميع الإعلانات فورًا؛ وبعد
 إعادة التثبيت أو على جهاز iPhone جديد بحساب Apple نفسه، يعيده زر "استعادة المشتريات".</p>
 <p>وترسل نسخة iPhone تقارير الاستخدام والأعطال إلى Google Firebase ‏(Firebase Analytics وFirebase Crashlytics) كما هو موضّح
 في "تقارير الاستخدام والأعطال" أعلاه، مرتبطة بمعرّف عشوائي لهذا التثبيت، ولا تتضمن أبدًا قيمًا صحية أو قياسات أو صورًا أو
@@ -494,24 +516,25 @@ iPhone. تبقى القراءات على جهازك مع ذلك الجري ول�
 Facts (يُرسل رقم الباركود فقط)، وتطلب تنبيهات الحر من MET Norway ‏(api.met.no) توقعات الطقس في المدينة التي اخترتها (تُرسل إحداثيات تلك المدينة فقط مقرّبة إلى نحو
 كيلومتر، ومعرّف للتطبيق مع بريد الدعم لدينا؛ مرة كل 3 ساعات على الأكثر).
 تُنشأ التذكيرات والإشعارات الأخرى على جهاز iPhone، ولا يُستخدم أي خادم للإشعارات. وتعمل دعوة صديق كما هو موضّح أعلاه، بالسجلات نفسها في Google Firebase وبطرق الحذف نفسها؛
-غير أن الطلب على iPhone لا يحمل رمز App Check، ورابط الدعوة يفتح صفحة KineoFit في App Store (لا ينقل App Store شيئًا إلى
+غير أن الطلب على iPhone لا يحمل رمز App Check، ورابط الدعوة يفتح صفحة كينيو فيت في App Store (لا ينقل App Store شيئًا إلى
 التثبيت الجديد، فيكتب صديقك الرمز من رسالتك).</p>
-<p><b>الخرائط.</b> في جهاز iPhone تأتي الخريطة خلف جرياتك من خرائط Apple. وما دام خيار الإعدادات ← الخصوصية ← «إظهار الخريطة خلف
-المسارات» مفعّلًا (وهو مفعّل ما لم توقفه)، يطلب جهازك من Apple خريطة المنطقة المعروضة، كما يفعل أي تطبيق يعرض خريطة، وفق سياسة
+<p><b>الخرائط.</b> في جهاز iPhone تأتي الخريطة خلف جرياتك من خرائط Apple. وما دام خيار الإعدادات ← الخصوصية ← "إظهار الخريطة خلف
+المسارات" مفعّلًا (وهو مفعّل ما لم توقفه)، يطلب جهازك من Apple خريطة المنطقة المعروضة، كما يفعل أي تطبيق يعرض خريطة، وفق سياسة
 خصوصية Apple. ولا يُرسل مسارك نفسه ولا مساراتك المحفوظة ولا سجل جرياتك. وعند إيقاف الخيار لا تُحمَّل أي خريطة، وتُرسم المسارات
-على خلفية سادة. أما ملفات المسارات التي تستوردها أو تصدّرها (GPX وTCX) فتذهب فقط إلى حيث تختار فتحها أو مشاركتها.</p>
+على خلفية سادة؛ ويوقف خيار "الخريطة أثناء الجري" خريطة شاشة الجري وحدها. وتحتفظ خرائط Apple بذاكرتها المؤقتة الخاصة، لذلك لا
+يوجد زر "حفظ للاستخدام دون اتصال" على iPhone. أما ملفات المسارات التي تستوردها أو تصدّرها (GPX وTCX) فتذهب فقط إلى حيث تختار فتحها أو مشاركتها.</p>
 <h3>حذف بياناتك على iPhone</h3>
-<p>الإعدادات ← بياناتك ← حذف بياناتي ← <b>امسح كل بياناتي</b> يحذف كل ما حفظه KineoFit على
+<p>الإعدادات ← بياناتك ← حذف بياناتي ← <b>امسح كل بياناتي</b> يحذف كل ما حفظه كينيو فيت على
 جهاز iPhone (التدريب والوجبات وبيانات الجسم والصور والإعدادات وبيانات الأدوات والتذكيرات المجدولة وأنشطة شاشة القفل) ثم يغلق
-التطبيق. ويمكنك أيضًا حذف التطبيق. تبقى البيانات التي كتبها KineoFit في صحة Apple هناك، ويمكنك حذفها من تطبيق صحة. وتُحذف
+التطبيق. ويمكنك أيضًا حذف التطبيق. تبقى البيانات التي كتبها كينيو فيت في صحة Apple هناك، ويمكنك حذفها من تطبيق صحة. وتُحذف
 تقارير الاستخدام والأعطال كما هو موضّح في "الاحتفاظ ببياناتك أو حذفها" أعلاه (تعرض صفحة حذف بياناتي معرّف تقاريرك ويمكنها
 إعادة ضبطه). وتُحفظ البيانات التي جمعتها شبكة الإعلانات وفق سياسة خصوصيتها، وإيقاف التتبّع من إعدادات iPhone يمنع استخدام معرّف الإعلانات.</p>
 </section>
 <section id="ar-delete"><h2>حذف بياناتك</h2>
 <h3>الخطوات</h3>
 <ol>
-<li>افتح KineoFit وانتقل إلى <b>أنت ← الإعدادات ← بياناتك ← حذف بياناتي</b>.</li>
-<li><b>امسح كل بياناتي</b> يحذف كل ما حفظه KineoFit على هاتفك، ويحذف قبل ذلك سجلات الدعوة ما دمت متصلًا بالإنترنت (انظر دعوة
+<li>افتح كينيو فيت وانتقل إلى <b>أنت ← الإعدادات ← بياناتك ← حذف بياناتي</b>.</li>
+<li><b>امسح كل بياناتي</b> يحذف كل ما حفظه كينيو فيت على هاتفك، ويحذف قبل ذلك سجلات الدعوة ما دمت متصلًا بالإنترنت (انظر دعوة
 صديق في سياسة الخصوصية). ويمكنك أيضًا مسح تخزين التطبيق من إعدادات هاتفك أو إلغاء تثبيته.</li>
 <li><b>حذف بيانات الدعوة</b> في شاشة دعوة صديق يحذف سجلات الدعوة وحدها من الخادم، وإن لم تكن متصلًا فيكتمل الحذف عند عودة
 الاتصال.</li>
@@ -523,7 +546,7 @@ Facts (يُرسل رقم الباركود فقط)، وتطلب تنبيهات ا
 <h3>ما الذي يُحذف</h3>
 <ul>
 <li>على هاتفك: التمارين والخطط والجريات والوجبات والماء وقياسات الجسم وفحوصاته وصور التقدم والملاحظات الصوتية ومحادثات المدرب
-ونماذج الذكاء الاصطناعي المنزّلة والإعدادات. لا يحتوي KineoFit على حسابات، فلا نحتفظ بأي شيء آخر يخصك، باستثناء:</li>
+ونماذج الذكاء الاصطناعي المنزّلة والإعدادات. لا يحتوي كينيو فيت على حسابات، فلا نحتفظ بأي شيء آخر يخصك، باستثناء:</li>
 <li>سجلات الدعوة إن استخدمت دعوة صديق: الرمز العشوائي ورقم تثبيت عشوائي وبصمة مفتاح عشوائي والوقت، ويحذفها التطبيق نفسه
 من Google Firebase.</li>
 <li>تقارير الاستخدام والأعطال المرتبطة بمعرّف تقاريرك (Google Firebase في Google Play، وHuawei AppGallery Connect في AppGallery).
@@ -540,10 +563,10 @@ Facts (يُرسل رقم الباركود فقط)، وتطلب تنبيهات ا
 </section>
 <section id="ar-terms"><h2>شروط الاستخدام</h2>
 <h3>1. عن هذه الشروط</h3>
-<p>تسري هذه الشروط عند استخدامك KineoFit، وهو تطبيق للتدريب والتغذية من Vitora Labs ("نحن"). باستخدامك التطبيق فإنك
+<p>تسري هذه الشروط عند استخدامك كينيو فيت، وهو تطبيق للتدريب والتغذية من Vitora Labs ("نحن"). باستخدامك التطبيق فإنك
 تقبل هذه الشروط. إذا لم تقبلها، فيُرجى عدم استخدام التطبيق.</p>
 <h3>2. ليس نصيحة طبية</h3>
-<p>يقدّم KineoFit معلومات عامة عن اللياقة والتغذية. وهو ليس جهازًا طبيًا، ولا يشخّص أي حالة أو يعالجها أو يقي منها.
+<p>يقدّم كينيو فيت معلومات عامة عن اللياقة والتغذية. وهو ليس جهازًا طبيًا، ولا يشخّص أي حالة أو يعالجها أو يقي منها.
 استشر مختصًا صحيًا قبل أن تبدأ تدريبًا أو نظامًا غذائيًا أو تغيّره، خصوصًا في حال الحمل أو الإصابة أو وجود حالة صحية. توقّف إذا
 شعرت بألم أو دوار أو ضيق في التنفّس. أنت من يقرّر ما يفعله ومدى شدة تدريبه.</p>
 <h3>3. التقديرات</h3>
@@ -558,7 +581,7 @@ Facts (يُرسل رقم الباركود فقط)، وتطلب تنبيهات ا
 <p>لا يتطلب التطبيق حسابًا، وما تُدخله يبقى على هاتفك ما لم تختر مشاركته. بياناتك ملك لك ويمكنك تصديرها. احتفظ بنسخ احتياطية، فقد
 يؤدي حذف التطبيق أو فقدان هاتفك إلى فقدان بياناتك. توضّح <a href="index.html">سياسة الخصوصية</a> كيفية التعامل مع البيانات.</p>
 <h3>7. المشتريات والإعلانات</h3>
-<p>التطبيق الأساسي مجاني وقد يعرض إعلانات. يتولى متجر التطبيقات الذي تستخدمه عمليات شراء KineoFit Pro وغيرها، وفق قواعده
+<p>التطبيق الأساسي مجاني وقد يعرض إعلانات. يتولى متجر التطبيقات الذي تستخدمه عمليات شراء كينيو فيت برو وغيرها، وفق قواعده
 للدفع والتجديد والإلغاء والاسترداد. أدِر اشتراكاتك من حسابك في المتجر. حذف التطبيق لا يلغي الاشتراك. ويمكنك استعادة عملية الشراء
 على جهاز مسجّل بحساب المتجر نفسه.</p>
 <h3>8. الخدمات الاختيارية</h3>
@@ -579,7 +602,7 @@ Facts (يُرسل رقم الباركود فقط)، وتطلب تنبيهات ا
 <p>راسلنا على <a href="mailto:kineofit.support@gmail.com">kineofit.support@gmail.com</a>. اذكر نوع هاتفك (Android أو Huawei أو iPhone) وما حدث.
 لا ترسل كلمات مرور أو بيانات دفع أو بيانات صحية لا تريد مشاركتها؛ فنحن لا نحتاج إليها.</p>
 <h3>استعادة عملية شراء</h3>
-<p>افتح كينيو فيت، ثم شاشة الخطط، واضغط «استعادة المشتريات». يستخدم ذلك حساب Google أو Huawei
+<p>افتح كينيو فيت، ثم شاشة الخطط، واضغط "استعادة المشتريات". يستخدم ذلك حساب Google أو Huawei
 أو Apple نفسه الذي اشتريت به، وإعادة تثبيت التطبيق لا تُفقدك الشراء.</p>
 <h3>إلغاء اشتراك</h3>
 <p>يدير المتجر الاشتراكات، لا كينيو فيت. Google Play: متجر Play، ملفك الشخصي، الدفعات والاشتراكات، الاشتراكات.
