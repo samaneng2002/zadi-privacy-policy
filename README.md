@@ -6,8 +6,9 @@ Live pages:
 
 - **Google Play (AdMob) version**: https://samaneng2002.github.io/zadi-privacy-policy/google.html
 - **Huawei AppGallery (Petal Ads) version**: https://samaneng2002.github.io/zadi-privacy-policy/huawei.html
+- **iPhone and iPad (App Store, AdMob) version**: https://samaneng2002.github.io/zadi-privacy-policy/ios.html
 
-To update: edit `google.html` or `huawei.html` directly and push to `main` — GitHub Pages redeploys automatically within a minute or two.
+To update: edit `google.html`, `huawei.html` or `ios.html` directly and push to `main` — GitHub Pages redeploys automatically within a minute or two.
 
 ## Saqr (action game)
 
