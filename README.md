@@ -25,3 +25,9 @@ Same hosting, one page per store (English + Arabic on each page), in the `kineof
 - **Google Play version**: https://samaneng2002.github.io/zadi-privacy-policy/kineofit/google.html
 - **Huawei AppGallery version**: https://samaneng2002.github.io/zadi-privacy-policy/kineofit/huawei.html
 - Index of both: https://samaneng2002.github.io/zadi-privacy-policy/kineofit/
+
+## Decorak (home planning)
+
+One page for all three stores (Google Play, Huawei AppGallery and App Store), English and Arabic, with the privacy policy, how to delete data, and support:
+
+- https://samaneng2002.github.io/zadi-privacy-policy/decorak/
